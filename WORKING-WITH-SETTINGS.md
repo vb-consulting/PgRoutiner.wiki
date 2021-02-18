@@ -335,8 +335,8 @@ $ pgroutiner --mapping:smallint int
 
 - Set the custom mapping of the generated output model names.
 - Default names are:
--- When routine returns a table, it is that table name in the pascal case.
--- When routine returns a record, it is the routine name in the pascal case (with an additional number if there are multiple records from overloads).
+    - When routine returns a table, it is that table name in the pascal case.
+    - When routine returns a record, it is the routine name in the pascal case (with an additional number if there are multiple records from overloads).
 - You can change the generated model names by setting this value.
 - Command-line argument: `--custom-models:KEY VALUE`. Examples: 
 ```
