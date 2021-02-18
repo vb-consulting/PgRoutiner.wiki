@@ -16,11 +16,11 @@ Configuration files follow .NET JSON configuration schema and have the following
 ```JSON
 {
   "ConnectionStrings": {
-     "Connection1": "connection string"
+     // connection strings
   },
 
   "PgRoutiner": {
-     "PgRoutinerSetting1": "PgRoutinerSetting1 value"
+     // pgRoutiner settings
   }
 
 }
