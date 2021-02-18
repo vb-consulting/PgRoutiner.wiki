@@ -1,6 +1,6 @@
 # Working with settings
 
-Settings are parsed in the following order:
+- Settings are parsed from the configuration files and from the command-line in the following order:
 
 1. `appsettings.PgRoutiner.json` configuration file if exists.
 2. `appsettings.json` configuration file if exists.
@@ -11,7 +11,7 @@ Settings are parsed in the following order:
 - `appsettings.Development.json` configuration file will override anything in the `appsettings.json` configuration file.
 - `appsettings.json` configuration file will override anything in the `appsettings.PgRoutiner.json` configuration file.
 
-Configuration files follow .NET JSON configuration schema and have the following basic form:
+- Configuration files follow .NET JSON configuration schema and have the following basic form:
 
 ```JSON
 {
@@ -25,9 +25,11 @@ Configuration files follow .NET JSON configuration schema and have the following
 }
 ```
 
-To see current setting values at any time, type `pgroutiner -s` or `pgroutiner -settings`.
+- PgRoutiner will ask to create a configuration file `appsettings.PgRoutiner.json` if no available configuration sections exist and there are no command-line switches supplied.
 
-To see help on each setting at any time, type `pgroutiner -h` or `pgroutiner -help`.
+- To see current setting values at any time, type `pgroutiner -s` or `pgroutiner -settings`.
+
+- To see help on each setting at any time, type `pgroutiner -h` or `pgroutiner -help`.
 
 ## General settings
 
