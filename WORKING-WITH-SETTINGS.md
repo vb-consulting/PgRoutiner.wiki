@@ -22,7 +22,6 @@ Configuration files follow .NET JSON configuration schema and have the following
   "PgRoutiner": {
      // pgRoutiner settings
   }
-
 }
 ```
 
