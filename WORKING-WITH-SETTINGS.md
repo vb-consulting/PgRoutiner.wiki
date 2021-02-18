@@ -62,6 +62,48 @@ $ pgroutiner --schema myschema
 - Configuration example:
 `"Schema": "MySchema"`
 
+### `Execute`
+
+- Executes the content of the SQL file on your connection. 
+- If the file does not exist, executes an SQL command from the parameter with the `psql` command-line tool and displays the result.
+- Default value is null, execution is disabled by the default.
+- All file paths are relative to the current path.
+- Command-line arguments: `-x FILE_OR_PSQL_COMMAND` or `--execute FILE_OR_PSQL_COMMAND`. Examples: 
+- Execute the `myscript.sql`:
+```
+$ pgroutiner -x myscript.sql
+```
+- Select all data from `actor` table and display the results
+```
+$ pgroutiner -x "select * from actor"
+```
+- Describe table `actors` and display the results
+```
+$ pgroutiner -x "\d actor"
+```
+- Configuration examples:
+`"Execute": "myscript.sql"`
+`"Execute": "select * from actor"`
+`"Execute": "\d actor"`
+
+For more information on `psql` command see the official [documentation](https://www.postgresql.org/docs/9.2/app-psql.html).
+
+### `Dump`
+
+- Display content in the console output instead of execution or file creation, `true` or `false`.
+- If set to `true`, each file will be dumped to the console instead of creating a new file.
+- Also applies to file execution or command execution of SQL content.
+- Default is `false`.
+- Command-line arguments: `-d` or `--dump`. Examples: 
+```
+$ pgroutiner -d
+```
+```
+$ pgroutiner --dump
+```
+- Configuration example:
+`"Dump": true`
+
 ### `Overwrite`
 
 - Should existing files be overwritten, `true` or `false`
